@@ -1,0 +1,17 @@
+booking_id,flight_id,passenger_name,seat_class,fare,booking_date
+1,101,"Ravi Kumar",Economy,4500.00,2026-06-01
+2,101,"Priya Sharma",Business,12000.00,2026-06-01
+3,102,"Aman Gupta",Economy,3200.00,2026-06-02
+4,103,"Sneha Iyer",Economy,6800.00,2026-06-02
+5,103,"Karan Mehta",Economy,6800.00,2026-06-03
+6,104,"Divya Nair",Business,15500.00,2026-06-03
+7,105,"Rohit Verma",Economy,2900.00,2026-06-04
+8,106,"Anjali Singh",Economy,4700.00,2026-06-04
+9,106,"Vikram Rao",Business,11200.00,2026-06-05
+10,107,"Neha Joshi",Economy,7100.00,2026-06-05
+11,108,"Arjun Nair",Economy,4900.00,2026-06-06
+12,109,"Meera Pillai",Business,13400.00,2026-06-06
+13,109,"Suresh Rao",Economy,5200.00,2026-06-07
+14,110,"Kavya Reddy",Economy,7300.00,2026-06-07
+15,102,"Ramesh Babu",Economy,3100.00,2026-06-08
+16,107,"Pooja Menon",Business,16000.00,2026-06-08

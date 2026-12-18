@@ -1,0 +1,11 @@
+flight_id,flight_number,airline_id,origin,destination,distance_km
+101,SK101,1,Delhi,Mumbai,1150
+102,SK102,1,Mumbai,Bangalore,840
+103,BJ201,2,Delhi,Chennai,1760
+104,BJ202,2,Chennai,Kolkata,1370
+105,CN301,3,Bangalore,Pune,730
+106,CN302,3,Pune,Delhi,1180
+107,FW401,4,Mumbai,Kolkata,1660
+108,FW402,4,Kolkata,Hyderabad,1180
+109,AS501,5,Hyderabad,Delhi,1260
+110,AS502,5,Delhi,Bangalore,1740
